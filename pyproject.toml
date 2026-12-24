@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-recognition-biometrics"
+version = "1.0.0"
+description = "Eigenfaces, Fisherfaces and LBPH face recognition with biometric evaluation (CMC, ROC/DET, EER) and cancelable BioHash templates"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Aiman Al-Fahad", email = "aimantelecom25@gmail.com"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "matplotlib>=3.5", "Pillow>=9.0"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/aiman-alfahad/face-recognition-biometrics"
+"Live demo" = "https://aiman-alfahad.github.io/face-recognition-biometrics/"
+
+[tool.setuptools]
+packages = ["facebio"]
